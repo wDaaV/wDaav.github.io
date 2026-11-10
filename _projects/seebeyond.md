@@ -1,6 +1,6 @@
 ---
 title: "See Beyond"
-excerpt: "Single Page Application for mobile devices with real-time support for assisting visually impaired people."
+excerpt: "Progressive Web App (PWA) for mobile devices with real-time support for assisting visually impaired people."
 collection: projects
 order: 2
 ---
