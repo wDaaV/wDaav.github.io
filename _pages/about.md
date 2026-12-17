@@ -33,13 +33,11 @@ Hello there. I'm Davide, a B.Sc. graduate in Computer and Automation Engineering
 
 ## Certifications 
 
-- Introduction to Cybersecurity, provided by Cisco Networking Academy
-- MATLAB Onramp, provided by MathWorks
+- Cyber Security 101 Learning Path, provided by Try Hack Me
 - Pre Security Learning Path, provided by Try Hack Me
+- MATLAB Onramp, provided by MathWorks
+- Introduction to Cybersecurity, provided by Cisco Networking Academy
 
-## Curriculum Vitae
-
-- [EN](/files/davideverditto_cv_en.pdf){:target="_blank"}
-- [IT](/files/davideverditto_cv_it.pdf){:target="_blank"}
+## [Curriculum Vitae] (/files/davideverditto_cv.pdf){:target="_blank"}
 
 </div>
