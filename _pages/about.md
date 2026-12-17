@@ -38,6 +38,6 @@ Hello there. I'm Davide, a B.Sc. graduate in Computer and Automation Engineering
 - MATLAB Onramp, provided by MathWorks
 - Introduction to Cybersecurity, provided by Cisco Networking Academy
 
-## [Curriculum Vitae] (/files/davideverditto_cv.pdf){:target="_blank"}
+## [Curriculum Vitae](/files/davideverditto_cv.pdf){:target="_blank"}
 
 </div>
